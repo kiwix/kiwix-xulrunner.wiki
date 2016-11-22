@@ -34,3 +34,9 @@ Note: this table is clearly incomplete and provisional.
 |exFAT|Some devices may not support this format. TBC|
 |Other|How should the app handle this?|
 
+##Further reading
+While we try to make sense of the many and various behaviours, here are some external links that may help us find ways to improve the app and devise better and more thorough tests.
+
+http://stackoverflow.com/questions/5694933/find-an-external-sd-card-location/38930531#38930531
+
+http://stackoverflow.com/documentation/android/150/storing-files-in-internal-external-storage#t=201611222157357354527 provides a helpful explanation of terminology which may demystify some aspects of the challenge.

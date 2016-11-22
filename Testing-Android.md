@@ -3,7 +3,7 @@ We want to test the key challenges of Kiwix for Android. Here's an overview of t
 
 ##High priority
 Here are the current high priority areas we want to test effectively:
-- storage: where the zim files are stored. Some devices have several locations. Some users report problems reading from the storage on their devices. How can we help users recognise limitations in the storage available e.g. if they try to download a large zim file (say 30GB) to a device that only has 23GB available (perhaps on a '64'GB micro sd-card). Do we warn them, prevent them, offer a file management facility, or ...?
+- [storage](Testing-Storage): where the zim files are stored. Some devices have several locations. Some users report problems reading from the storage on their devices. How can we help users recognise limitations in the storage available e.g. if they try to download a large zim file (say 30GB) to a device that only has 23GB available (perhaps on a '64'GB micro sd-card). Do we warn them, prevent them, offer a file management facility, or ...?
 - format of the partition: large zim files can't be stored as a single file on some file formats. Hopefully we help users download and transfer the content packaged so it'll work on their devices. They may also try transferring and/or copying zim files to devices. How can we make the UX as easy and helpful as possible? 
 - effects of other software, particularly screen overlays. The effects are particularly annoying if users have invested time and money downloading the large custom apps e.g. Medical Wikipedia only to face installation problems
 limitations and problems with the Google Play download for the custom apps.

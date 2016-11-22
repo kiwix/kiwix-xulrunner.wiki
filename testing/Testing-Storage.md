@@ -1,0 +1,35 @@
+#Testing Storage
+Android devices can offer a range of different storage options, ranging from a single small internal area to devices that support OTG USB drives and/or removable SD-cards. Early releases of Android offered a single logical `/sdcard/` location. However the current range of Android releases that Kiwix supports multiple storage locations.
+
+Specific models of Android devices are predicatable in terms of the features they offer. Yet the combination of various changes in the Android platform, and the more recent options users have to allow/deny and reset permissions means the testing may become more complex than we'd first consider. Also users can often change removable storage from run to run of the kiwix app, and even potentially while the app is running.
+
+##Testing ideas
+Here are some initial testing ideas for testing storage
+
+###Potential permutations
+
+|Device type|
+|-----------|
+|Single internal storage|
+|Single external, removable storage|
+|Dual storage, internal non-removable, external removable|
+|Poly storage: e.g. OTG, internal and external storage options|
+
+|Android version|Key characteristics|
+|---------------|-------------------|
+|<= 4.3         | |
+|4.4            | |
+|>= 6.0         | |
+
+Note: this table is clearly incomplete and provisional. 
+
+|Capacity|Remarks|
+|--------|-------|
+|< size of zim file to download|Download shouldn't start as the download won't complete successfully.|
+|100% to 110% of size of zim file to download|Device could easily run out of working storage.|
+
+|Partition format|
+|FAT32|
+|exFAT|
+|Other|
+

@@ -28,8 +28,9 @@ Note: this table is clearly incomplete and provisional.
 |< size of zim file to download|Download shouldn't start as the download won't complete successfully.|
 |100% to 110% of size of zim file to download|Device could easily run out of working storage.|
 
-|Partition format|
-|FAT32|
-|exFAT|
-|Other|
+|Partition format|Remarks|
+|----------------|-------|
+|FAT32|Maximum file size is 2GB|
+|exFAT|Some devices may not support this format. TBC|
+|Other|How should the app handle this?|
 

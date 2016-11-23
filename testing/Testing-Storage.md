@@ -40,3 +40,7 @@ While we try to make sense of the many and various behaviours, here are some ext
 http://stackoverflow.com/questions/5694933/find-an-external-sd-card-location/38930531#38930531
 
 http://stackoverflow.com/documentation/android/150/storing-files-in-internal-external-storage#t=201611222157357354527 provides a helpful explanation of terminology which may demystify some aspects of the challenge.
+
+https://source.android.com/devices/storage/config.html One of a set of related articles on how the Android OS handles storage. The articles describe the changes that have happened in various Android releases. These are useful background reading, they don't cover storage from the perspective of an app.
+
+https://possiblemobile.com/2014/03/android-external-storage/ A very detailed explanation of changes introduced in KitKat.
